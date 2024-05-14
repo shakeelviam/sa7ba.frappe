@@ -1,14 +1,16 @@
 {
-    "rtl_desk.bundle.css": "/assets/frappe/dist/css-rtl/desk.bundle.PJXETUUG.css",
-    "rtl_email.bundle.css": "/assets/frappe/dist/css-rtl/email.bundle.UKNRWVKM.css",
-    "rtl_login.bundle.css": "/assets/frappe/dist/css-rtl/login.bundle.CSCOKC2O.css",
-    "rtl_print.bundle.css": "/assets/frappe/dist/css-rtl/print.bundle.GCFQ4UY4.css",
-    "rtl_print_format.bundle.css": "/assets/frappe/dist/css-rtl/print_format.bundle.GPCTUAFV.css",
-    "rtl_report.bundle.css": "/assets/frappe/dist/css-rtl/report.bundle.QIIJUVTT.css",
-    "rtl_web_form.bundle.css": "/assets/frappe/dist/css-rtl/web_form.bundle.CYPHQDCI.css",
-    "rtl_website.bundle.css": "/assets/frappe/dist/css-rtl/website.bundle.BQFMFDXM.css",
-    "rtl_erpnext-web.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext-web.bundle.7RLLLQNK.css",
-    "rtl_erpnext.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext.bundle.3U3ZTK3O.css",
-    "rtl_erpnext_email.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext_email.bundle.CO2CRPUN.css",
-    "rtl_hrms.bundle.css": "/assets/hrms/dist/css-rtl/hrms.bundle.N3O7TL6T.css"
+    "rtl_desk.bundle.css": "/assets/frappe/dist/css-rtl/desk.bundle.PEWJKHDA.css",
+    "rtl_email.bundle.css": "/assets/frappe/dist/css-rtl/email.bundle.LYTA7AIT.css",
+    "rtl_login.bundle.css": "/assets/frappe/dist/css-rtl/login.bundle.T4EJSJU6.css",
+    "rtl_print.bundle.css": "/assets/frappe/dist/css-rtl/print.bundle.7PVU4L2E.css",
+    "rtl_print_format.bundle.css": "/assets/frappe/dist/css-rtl/print_format.bundle.EDDLK5ON.css",
+    "rtl_report.bundle.css": "/assets/frappe/dist/css-rtl/report.bundle.LVZJCMOB.css",
+    "rtl_web_form.bundle.css": "/assets/frappe/dist/css-rtl/web_form.bundle.OH2IQVCR.css",
+    "rtl_website.bundle.css": "/assets/frappe/dist/css-rtl/website.bundle.KN2JU33V.css",
+    "rtl_webshop-web.bundle.css": "/assets/webshop/dist/css-rtl/webshop-web.bundle.2XFY6PVV.css",
+    "rtl_erpnext-web.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext-web.bundle.2NVTNXN4.css",
+    "rtl_erpnext.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext.bundle.DLVQYXYM.css",
+    "rtl_erpnext_email.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext_email.bundle.2CKATNSC.css",
+    "rtl_hrms.bundle.css": "/assets/hrms/dist/css-rtl/hrms.bundle.X5SEBXGG.css",
+    "rtl_lms.bundle.css": "/assets/lms/dist/css-rtl/lms.bundle.LH57RMZQ.css"
 }

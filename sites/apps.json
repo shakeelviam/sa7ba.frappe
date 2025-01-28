@@ -38,46 +38,6 @@
         "idx": 4,
         "version": "16.0.0-dev"
     },
-    "recruitment_website": {
-        "is_repo": true,
-        "resolution": {
-            "commit_hash": "bb748c2fa19ea5bf1ad8f7fa8d39caba49186b7e",
-            "branch": "develop"
-        },
-        "required": [],
-        "idx": 5,
-        "version": "0.0.1"
-    },
-    "restaurant_management": {
-        "is_repo": true,
-        "resolution": {
-            "commit_hash": "446759bd0c5c163e614140780c5a2318e3b783d9",
-            "branch": "master"
-        },
-        "required": [],
-        "idx": 6,
-        "version": "1.3.7"
-    },
-    "getpos": {
-        "is_repo": true,
-        "resolution": {
-            "commit_hash": "a64d19615cb0c440d5ccf695d0ae0408a00f916b",
-            "branch": "deployment-development"
-        },
-        "required": [],
-        "idx": 7,
-        "version": "0.0.1"
-    },
-    "frappe_whatsapp": {
-        "is_repo": true,
-        "resolution": {
-            "commit_hash": "780f635f94f5b05274f24716a2b06a72c7560527",
-            "branch": "master"
-        },
-        "required": [],
-        "idx": 8,
-        "version": "0.0.2"
-    },
     "webshop": {
         "is_repo": true,
         "resolution": {
@@ -87,15 +47,5 @@
         "required": [],
         "idx": 9,
         "version": "0.0.1"
-    },
-    "lms": {
-        "is_repo": true,
-        "resolution": {
-            "commit_hash": "d53123cf07fbe1f968e93b6ebc6db327c0d499fc",
-            "branch": "develop"
-        },
-        "required": [],
-        "idx": 10,
-        "version": "1.0.0"
     }
 }

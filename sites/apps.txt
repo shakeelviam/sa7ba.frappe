@@ -1,10 +1,5 @@
 frappe
-lms
 webshop
-recruitment_website
 payments
-restaurant_management
-frappe_whatsapp
-getpos
 erpnext
 hrms
